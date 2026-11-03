@@ -18,7 +18,7 @@ def plot_voltage_vs_time(time, voltage, max_voltage):
     plt.grid(True)
     
     # СОХРАНЕНИЕ ГРАФИКА В ФАЙЛ
-    plt.savefig("voltage_plot.png", dpi=300)
+    plt.savefig("RC1_voltage_plot.png", dpi=300)
     print("График напряжения сохранен в файл voltage_plot.png")
     
     plt.show()
@@ -43,7 +43,7 @@ def plot_sampling_period_hist(time):
     plt.grid(True)
     
     # СОХРАНЕНИЕ ГИСТОГРАММЫ В ФАЙЛ
-    plt.savefig("histogram_plot.png", dpi=300)
+    plt.savefig("RC1_histogram_plot.png", dpi=300)
     print("Гистограмма сохранена в файл histogram_plot.png")
     
     plt.show()
